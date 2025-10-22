@@ -1,0 +1,18 @@
+name,default_margin_percent
+Laptops,15
+Desktops,12
+Monitors,20
+Keyboards,35
+Mice,40
+Headsets,30
+Webcams,35
+Motherboards,18
+CPUs (Processors),10
+GPUs (Graphics Cards),12
+RAM (Memory),25
+SSD (Solid State Drives),22
+HDD (Hard Disk Drives),20
+Power Supplies (PSU),25
+PC Cases,30
+Routers,25
+Cables & Adapters,50

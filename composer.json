@@ -1,0 +1,12 @@
+{
+    "name": "lenovo/computer_shop",
+    "version": "1.0.0",
+    "autoload": {
+        "psr-4": {
+            "Lenovo\\ComputerShop\\": "src/"
+        }
+    },
+    "require": {
+        "mpdf/mpdf": "^8.0"
+    }
+}

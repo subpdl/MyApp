@@ -1,0 +1,6 @@
+name,phone,email
+"John Doe","9801234567","john.doe@example.com"
+"Jane Smith","9807654321","jane.smith@example.com"
+"Walk-in Customer",,""
+"Corporate Client Inc.","01-5551234","accounts@corporate.com"
+"Suresh Kumar","9841112233","suresh.k@example.com"
